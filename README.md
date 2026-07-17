@@ -6,7 +6,7 @@ Submitted by: **Olabode Jimoh**
 
 Cyber Defense Crewmates is a React application for creating and managing a crew of cybersecurity specialists. Each crewmate has a codename, role, experience level, and mission. The project uses React Router for navigation and Supabase for persistent data.
 
-Time spent: **___ hours**
+Time spent: **10hours**
 
 ## Required Features
 
