@@ -40,12 +40,18 @@ Time spent: **___ hours**
 
 ## Video Walkthrough
 
-`Add walkthrough link here`
+Watch the complete Unit 7 Project 7 walkthrough here:
 
-<!-- Replace this note with the name of the recording tool used. -->
+https://www.loom.com/share/ff680ecef6ac490d9518dffab9d79194
+
+[![Watch the Unit 7 Project 7 walkthrough on Loom](https://cdn.loom.com/sessions/thumbnails/ff680ecef6ac490d9518dffab9d79194-3fb18baecb67e7ff-full-play.gif)](https://www.loom.com/share/ff680ecef6ac490d9518dffab9d79194)
 
 ## Notes
 
 - The app uses the existing `crewmates` table and its Row Level Security policies for live CRUD operations.
 - Local environment credentials belong in `.env.local` and must never be committed.
 - All feature checkboxes remain unchecked until the features are implemented and verified.
+
+## License
+
+This project was created for educational purposes as part of CodePath WEB102.
