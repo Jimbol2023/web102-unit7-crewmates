@@ -28,15 +28,15 @@ Time spent: **___ hours**
 
 ### Home page
 
-`Add screenshot here`
+![Cyber Defense Crewmates home page](screenshots/home-page.png)
 
 ### Create crewmate page
 
-`Add screenshot here`
+![Create crewmate form](screenshots/create-crewmate-page.png)
 
 ### Crewmate gallery
 
-`Add screenshot here`
+![Crewmate gallery empty state](screenshots/crewmate-gallery.png)
 
 ## Video Walkthrough
 
