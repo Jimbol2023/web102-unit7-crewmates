@@ -9,7 +9,7 @@ function Home() {
 
       <section className="hero-panel">
         <h2>Build your defense team</h2>
-        <p>Recruit crewmates by codename, specialty, clearance level, and mission profile.</p>
+        <p>Recruit crewmates by codename, role, experience, and mission.</p>
         <div className="actions">
           <Link className="button" to="/create">Recruit a crewmate</Link>
           <Link className="button secondary" to="/crewmates">View the crew</Link>

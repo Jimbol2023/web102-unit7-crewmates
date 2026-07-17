@@ -158,6 +158,66 @@ button:disabled {
   color: #8da8ba;
 }
 
+.success-message,
+.error-message {
+  margin: 1.25rem 0;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.success-message {
+  color: #a7f3d0;
+  background: #123528;
+  border: 1px solid #276749;
+}
+
+.error-message {
+  color: #fecaca;
+  background: #3b171b;
+  border: 1px solid #7f1d1d;
+}
+
+.error-message p {
+  margin-top: 0;
+}
+
+.empty-state {
+  text-align: center;
+}
+
+.detail-panel dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.65rem 1.25rem;
+}
+
+.detail-panel dt {
+  color: #8da8ba;
+  font-weight: 700;
+}
+
+.detail-panel dd {
+  margin: 0;
+}
+
+.danger-zone {
+  max-width: 600px;
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  background: #2b171b;
+  border: 1px solid #6f2932;
+  border-radius: 12px;
+}
+
+.danger-zone h2 {
+  margin-top: 0;
+}
+
+.danger-button {
+  color: #fff;
+  background: #b42332;
+}
+
 @media (max-width: 700px) {
   .app-shell {
     grid-template-columns: 1fr;

@@ -2,12 +2,27 @@ import { useState } from 'react'
 
 const emptyCrewmate = {
   name: '',
-  specialty: 'Threat Analyst',
-  clearance_level: 'Level 1',
-  bio: '',
+  role: 'Security Analyst',
+  experience: 'Rookie',
+  mission: '',
 }
 
-function CrewmateForm({ initialValues = emptyCrewmate, submitLabel = 'Save crewmate', onSubmit, disabled = false }) {
+const roleOptions = [
+  'Security Analyst',
+  'Threat Hunter',
+  'Incident Responder',
+  'Penetration Tester',
+  'Digital Forensics Specialist',
+]
+
+const experienceOptions = ['Rookie', 'Skilled', 'Elite']
+
+function CrewmateForm({
+  initialValues = emptyCrewmate,
+  submitLabel = 'Save crewmate',
+  onSubmit,
+  disabled = false,
+}) {
   const [formData, setFormData] = useState(initialValues)
 
   function handleChange(event) {
@@ -15,10 +30,15 @@ function CrewmateForm({ initialValues = emptyCrewmate, submitLabel = 'Save crewm
     setFormData((current) => ({ ...current, [name]: value }))
   }
 
-  function handleSubmit(event) {
+  async function handleSubmit(event) {
     event.preventDefault()
     if (onSubmit && !disabled) {
-      onSubmit(formData)
+      await onSubmit({
+        name: formData.name.trim(),
+        role: formData.role,
+        experience: formData.experience,
+        mission: formData.mission.trim(),
+      })
     }
   }
 
@@ -30,28 +50,28 @@ function CrewmateForm({ initialValues = emptyCrewmate, submitLabel = 'Save crewm
       </div>
 
       <div className="form-field">
-        <label htmlFor="specialty">Cyber specialty</label>
-        <select id="specialty" name="specialty" value={formData.specialty} onChange={handleChange}>
-          <option>Threat Analyst</option>
-          <option>Incident Responder</option>
-          <option>Penetration Tester</option>
-          <option>Security Engineer</option>
+        <label htmlFor="role">Role</label>
+        <select id="role" name="role" value={formData.role} onChange={handleChange} required>
+          {roleOptions.map((role) => <option key={role}>{role}</option>)}
         </select>
       </div>
 
       <div className="form-field">
-        <label htmlFor="clearance_level">Clearance level</label>
-        <select id="clearance_level" name="clearance_level" value={formData.clearance_level} onChange={handleChange}>
-          <option>Level 1</option>
-          <option>Level 2</option>
-          <option>Level 3</option>
-          <option>Level 4</option>
+        <label htmlFor="experience">Experience</label>
+        <select id="experience" name="experience" value={formData.experience} onChange={handleChange} required>
+          {experienceOptions.map((experience) => <option key={experience}>{experience}</option>)}
         </select>
       </div>
 
       <div className="form-field">
-        <label htmlFor="bio">Mission profile</label>
-        <textarea id="bio" name="bio" value={formData.bio} onChange={handleChange} />
+        <label htmlFor="mission">Mission</label>
+        <textarea
+          id="mission"
+          name="mission"
+          value={formData.mission}
+          onChange={handleChange}
+          placeholder="Describe this crewmate's mission"
+        />
       </div>
 
       <button type="submit" disabled={disabled}>{submitLabel}</button>
